@@ -2,7 +2,7 @@
 
 An educational reference book covering common medical procedures, clinical interventions, and patient-facing procedure information.
 
-The book is written in LaTeX and includes both the complete source and a compiled PDF.
+The book is written in LaTeX. The repository contains the source files and assets; build the PDF locally using the instructions below.
 
 The [source-verification matrix](SOURCE_MATRIX.md) records the expected source standard and the current citation-audit status for each active chapter.
 
@@ -10,34 +10,34 @@ The [source-verification matrix](SOURCE_MATRIX.md) records the expected source s
 
 Each included chapter is designed to explain a procedure in clear clinical language, including relevant indications, preparation, performance, precautions, risks, recovery, results, and follow-up.
 
-The active book intentionally excludes:
+The active book focuses on diagnostic and therapeutic procedures. It excludes:
 
 - Major operative surgeries
-- Laboratory-test chapters
+- Standalone laboratory-test chapters
 
-Some excluded source chapters remain in the chapters directory for archival and future editorial use, but they are not included in the active book compilation.
+Some excluded procedure source chapters remain in `chapters/` for archival and future editorial use. The compiled book also includes appendices with laboratory reference material; these are not standalone laboratory-test chapters.
 
 ## Repository layout
 
 ~~~text
 .
 ├── med_procedures.tex      # Main LaTeX document
-├── medical_procedures.pdf   # Compiled book
-├── chapters/                # Procedure chapter sources
-├── images/chapters/          # Chapter overview illustrations
+├── book_cover.png           # Cover image used by the document
+├── chapters/                # Procedure chapters and appendices
+├── images/chapters/         # Chapter overview illustrations
+├── SOURCE_MATRIX.md         # Source and citation-audit tracking
 └── README.md               # Project documentation
 ~~~
 
 ## Building the book
 
-Install a LaTeX distribution such as TeX Live or MiKTeX, then run:
+Install a LaTeX distribution such as TeX Live or MiKTeX with `latexmk`, then run from the repository root:
 
 ~~~bash
-pdflatex -interaction=nonstopmode -halt-on-error med_procedures.tex
-pdflatex -interaction=nonstopmode -halt-on-error med_procedures.tex
+latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=build med_procedures.tex
 ~~~
 
-The second pass updates cross-references and the table of contents. Build artifacts such as AUX, LOG, OUT, and TOC files are generated locally and are not part of the repository's maintained source.
+`latexmk` runs LaTeX as many times as needed to update cross-references and the table of contents. The PDF and auxiliary files are written to `build/`. The PDF is a generated build artifact and is not currently tracked in the repository.
 
 ## Editorial scope
 
@@ -55,7 +55,7 @@ Contributions should:
 4. Avoid universal instructions where management depends on patient-specific factors.
 5. Keep the active inclusion list consistent with the project scope.
 
-Please run a clean two-pass LaTeX build before submitting changes.
+Please run a clean LaTeX build before submitting changes. For example, remove the local build output and rebuild with the command above.
 
 ## License
 

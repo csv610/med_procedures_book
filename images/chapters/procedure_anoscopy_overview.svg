@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
+  <rect width="1600" height="1100" fill="#f7fafc"/>
+  <text x="800" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#18344c">Anoscopy: the area examined</text>
+  <text x="800" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#526778">Conceptual side view of the anal canal and nearby lower rectum</text>
+
+  <!-- Simplified sagittal section of the distal bowel -->
+  <path d="M610 205 C585 300 590 395 610 470 L610 720 C610 790 650 825 710 825 L710 905 C710 955 675 990 625 1002 L570 1012 L570 1040 L780 1040 C820 1020 840 975 840 920 L840 820 C900 785 930 740 930 680 L930 250 C930 215 900 190 865 190 L675 190 C645 190 620 195 610 205Z" fill="#f2c9c5" stroke="#9c5d62" stroke-width="8"/>
+  <path d="M700 245 C690 370 690 505 700 625 C705 695 715 750 735 798" fill="none" stroke="#c97e7d" stroke-width="20" stroke-linecap="round"/>
+  <path d="M735 798 C746 835 748 880 744 920" fill="none" stroke="#c97e7d" stroke-width="17" stroke-linecap="round"/>
+  <path d="M736 920 C733 955 710 979 675 989" fill="none" stroke="#9c5d62" stroke-width="12" stroke-linecap="round"/>
+
+  <!-- Short anoscope and limited viewing field -->
+  <path d="M250 928 L690 928 L720 952 L690 976 L250 976 Z" fill="#4b7187" stroke="#24485f" stroke-width="6"/>
+  <path d="M300 940 L660 940 L660 964 L300 964 Z" fill="#cce8ee"/>
+  <path d="M665 928 L706 952 L665 976" fill="none" stroke="#18344c" stroke-width="7"/>
+  <path d="M705 940 L805 842 L805 914 L705 963Z" fill="#f6d86b" opacity="0.58"/>
+  <path d="M750 840 L750 915" stroke="#167d93" stroke-width="34" opacity="0.38"/>
+  <path d="M754 842 L754 916" stroke="#167d93" stroke-width="7" stroke-dasharray="12 12"/>
+
+  <!-- Labels -->
+  <g font-family="Arial, sans-serif" fill="#18344c">
+    <text x="1050" y="315" font-size="30" font-weight="700">Rectum</text>
+    <path d="M1020 325 L930 325" stroke="#18344c" stroke-width="4"/>
+    <text x="1050" y="535" font-size="28" font-weight="700">Lower rectum</text>
+    <path d="M1020 545 L970 545 L970 785 L805 825" fill="none" stroke="#18344c" stroke-width="4"/>
+    <text x="1050" y="690" font-size="28" font-weight="700">Anal canal</text>
+    <path d="M1020 700 L930 700 L820 835 L760 880" fill="none" stroke="#18344c" stroke-width="4"/>
+    <text x="1050" y="835" font-size="28" font-weight="700">Anus</text>
+    <path d="M1020 845 L950 845 L950 925 L700 990" fill="none" stroke="#18344c" stroke-width="4"/>
+    <text x="100" y="850" font-size="27" font-weight="700">Short rigid anoscope</text>
+    <path d="M405 860 L405 920" stroke="#18344c" stroke-width="4"/>
+    <rect x="100" y="210" width="420" height="132" rx="16" fill="#ffffff" stroke="#b7cbd5" stroke-width="3"/>
+    <rect x="128" y="237" width="32" height="32" rx="5" fill="#f6d86b" stroke="#12677a" stroke-width="3"/>
+    <text x="180" y="263" font-size="25" font-weight="700" fill="#12677a">Area viewed</text>
+    <text x="128" y="307" font-size="22" fill="#18344c">Anal canal + nearby lower rectum</text>
+  </g>
+  <!-- Typical examination position with patient and clinician visible -->
+  <rect x="70" y="385" width="500" height="360" rx="18" fill="#ffffff" stroke="#b7cbd5" stroke-width="3"/>
+  <text x="100" y="430" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#18344c">Typical exam position</text>
+  <text x="100" y="462" font-family="Arial, sans-serif" font-size="20" fill="#526778">Patient on left side, knees bent</text>
+  <path d="M95 682 L520 682" stroke="#8da4b3" stroke-width="10" stroke-linecap="round"/>
+  <rect x="105" y="685" width="390" height="22" rx="8" fill="#dfe8ed"/>
+  <!-- Patient: side-lying, covered, knees flexed -->
+  <circle cx="154" cy="566" r="34" fill="#e8b99e" stroke="#7b5b54" stroke-width="4"/>
+  <path d="M184 568 C220 540 285 548 326 582 L350 620 C330 650 286 657 247 634 L192 615Z" fill="#86b7ce" stroke="#426b80" stroke-width="5"/>
+  <path d="M318 612 C350 611 372 586 398 584 C415 583 424 599 414 612 L381 644 C363 657 339 651 322 637" fill="none" stroke="#426b80" stroke-width="19" stroke-linecap="round"/>
+  <path d="M318 623 C347 631 369 655 396 654 C412 654 421 639 411 628" fill="none" stroke="#426b80" stroke-width="19" stroke-linecap="round"/>
+  <path d="M218 584 L275 600" stroke="#e8b99e" stroke-width="12" stroke-linecap="round"/>
+  <!-- Clinician beside patient -->
+  <circle cx="468" cy="522" r="27" fill="#e8b99e" stroke="#7b5b54" stroke-width="4"/>
+  <path d="M441 554 L490 554 L510 655 L428 655Z" fill="#4b7187" stroke="#24485f" stroke-width="5"/>
+  <path d="M443 578 L398 625" stroke="#24485f" stroke-width="15" stroke-linecap="round"/>
+  <path d="M401 625 L377 636" stroke="#e8b99e" stroke-width="11" stroke-linecap="round"/>
+  <path d="M442 652 L433 679 M488 652 L500 679" stroke="#24485f" stroke-width="15" stroke-linecap="round"/>
+  <path d="M369 635 L350 628" stroke="#18344c" stroke-width="5" stroke-linecap="round"/>
+  <text x="105" y="730" font-family="Arial, sans-serif" font-size="18" fill="#526778">Clinician at bedside; exam instrument shown in anatomy view.</text>
+  <text x="800" y="1085" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#607482">Schematic anatomy; not to scale</text>
+</svg>
