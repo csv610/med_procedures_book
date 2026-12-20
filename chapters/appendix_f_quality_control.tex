@@ -15,9 +15,9 @@ This appendix explains how labs ensure accuracy, what quality control actually m
 
 Every lab test goes through three phases, and errors can occur at any point.
 
-\subsection{What Preparation Is Needed}
+\subsection{Pre-Analytical Phase --- Before the Sample Is Tested}
 
-This is everything that happens before the blood even reaches the lab machine. \textbf{Approximately 60--70\% of all laboratory errors occur in this phase.}
+This is everything that happens before the sample even reaches the lab machine. \textbf{Approximately 60--70\% of all laboratory errors occur in this phase.}
 
 \begin{itemize}
     \item \textbf{Test ordering:} Was the right test ordered? Did the doctor check whether the patient was fasting?
@@ -38,7 +38,7 @@ You can reduce pre-analytical errors by:
     \item Asking whether exercise or time of day could affect your results.
 \end{itemize}
 
-\subsection{How This Test Is Performed}
+\subsection{Analytical Phase --- During Testing}
 
 This is when the lab machine actually measures your sample. Errors here are caught by quality control systems.
 
@@ -53,7 +53,7 @@ This is when the lab machine actually measures your sample. Errors here are caug
 
 Most analytical errors are caught by the lab's internal quality control system before results are released. If your results seem wildly different from previous results, ask: ``Was this sample hemolyzed? Was there any problem with the analysis?''
 
-\subsection{What Happens After the Test}
+\subsection{Post-Analytical Phase --- After Testing}
 
 Even after the machine gives a result, errors can still occur.
 
@@ -73,7 +73,7 @@ Always check your lab results when they are posted to your patient portal. Compa
 
 Every clinical laboratory runs quality control (QC) materials every day --- usually at the start of each shift. QC materials are samples with known values that are run through the same machines used for your blood.
 
-\subsection{How This Test Is Performed}
+\subsection{How Daily QC Works}
 
 \begin{enumerate}
     \item The lab runs a QC sample with a known value (for example, a potassium of 4.2 mEq/L).
@@ -96,16 +96,16 @@ QC results are plotted on a Levey-Jennings chart over time. The center line is t
 
 The Westgard multirule system is the standard method for determining whether a QC result is acceptable or whether the machine is out of control.
 
-\begin{longtable}{@{}ll@{}}
+\begin{longtable}{@{}p{0.26\textwidth}p{0.69\textwidth}@{}}
 \toprule
-\textbf{Rule} \& \textbf{What It Means} \\
+\textbf{Rule} & \textbf{What It Means} \\
 \midrule
-$1_{2s}$ (warning) \& One QC result is more than 2 standard deviations from the mean. Not a rejection by itself, but triggers closer inspection of the other rules. \\
-$1_{3s}$ (reject) \& One QC result is more than 3 standard deviations from the mean. The machine is clearly out of control. Reject the run. \\
-$2_{2s}$ (reject) \& Two consecutive QC results are more than 2 standard deviations from the mean, on the same side. This suggests a systematic error (calibration drift). \\
-$R_{4s}$ (reject) \& The range between two consecutive QC results exceeds 4 standard deviations. This suggests random error (instability). \\
-$4_{1s}$ (reject) \& Four consecutive QC results are more than 1 standard deviation from the mean, on the same side. A slow, persistent shift. \\
-$10_{\bar{x}}$ (reject) \& Ten consecutive QC results are on the same side of the mean. The mean has shifted. \\
+$1_{2s}$ (warning) & One QC result is more than 2 standard deviations from the mean. Not a rejection by itself, but triggers closer inspection of the other rules. \\
+$1_{3s}$ (reject) & One QC result is more than 3 standard deviations from the mean. The machine is out of control (random error). Reject the run. \\
+$2_{2s}$ (reject) & Two consecutive QC results are more than 2 standard deviations from the mean, on the same side. This suggests a systematic error (such as calibration drift). \\
+$R_{4s}$ (reject) & Within the same run, the range between two QC results exceeds 4 standard deviations (one above $+2$ SD and one below $-2$ SD). This suggests random error (instability). \\
+$4_{1s}$ (reject) & Four consecutive QC results are more than 1 standard deviation from the mean, on the same side. Indicates a slow, persistent shift. \\
+$10_{\bar{x}}$ (reject) & Ten consecutive QC results are on the same side of the mean. The mean has shifted. \\
 \bottomrule
 \end{longtable}
 
@@ -118,43 +118,43 @@ You do not need to memorize these rules. What matters is understanding that \tex
 
 External quality control (also called proficiency testing or PT) is when an external organization sends samples to the lab, and the lab must produce results that agree with the expected values.
 
-\begin{longtable}{@{}ll@{}}
+\begin{longtable}{@{}p{0.28\textwidth}p{0.67\textwidth}@{}}
 \toprule
-\textbf{Aspect} \& \textbf{Details} \\
+\textbf{Aspect} & \textbf{Details} \\
 \midrule
-Frequency \& At least 3 times per year (required by CLIA in the US) \\
-Acceptable performance \& 80\% or more of results must be within the acceptable range \\
-Providers \& CAP (College of American Pathologists), AABB, state programs, CMS \\
-Purpose \& Verifies that the lab's entire testing process is accurate \\
+Frequency & At least 3 testing events per year (required by CLIA in the US for most regulated tests) \\
+Acceptable performance & 80\% or more of results must be within the acceptable range for most tests (100\% is required for ABO/Rh blood typing and compatibility testing) \\
+Providers & CMS-approved programs such as CAP (College of American Pathologists), AABB, AAB, API, and certain state programs \\
+Purpose & Verifies that the lab's entire testing process agrees with peer labs and expected target values \\
 \bottomrule
 \end{longtable}
 
 \subsubsection{What This Means For You}
 
-Proficiency testing ensures that your lab's results agree with results from other labs around the country. If a lab consistently fails proficiency testing, it can lose its accreditation --- meaning it can no longer perform lab testing.
+Proficiency testing ensures that your lab's results agree with results from other labs around the country. If a lab consistently fails proficiency testing, it can face sanctions, suspension of testing for that analyte, or loss of its accreditation/CLIA certificate.
 
 \clearpage
 \section{Method Validation --- How Labs Prove Their Tests Work}
 
 Before a lab can offer a new test, it must validate the method --- proving that the test is accurate, precise, and reliable.
 
-\begin{longtable}{@{}ll@{}}
+\begin{longtable}{@{}p{0.28\textwidth}p{0.67\textwidth}@{}}
 \toprule
-\textbf{Parameter} \& \textbf{What It Means} \\
+\textbf{Parameter} & \textbf{What It Means} \\
 \midrule
-Accuracy \& How close the measured value is to the true value \\
-Precision \& How reproducible the results are (same sample, same result every time) \\
-Linearity \& The range of values the test can measure accurately \\
-Analytical sensitivity \& The smallest amount the test can detect \\
-Analytical specificity \& The test's ability to measure only the target substance, not similar ones \\
-Interference testing \& Checking whether other substances in blood (drugs, bilirubin, lipids) affect the result \\
-Reference ranges \& Establishing normal ranges for the specific population served by the lab \\
+Accuracy & How close the measured value is to the true value \\
+Precision & How reproducible the results are (same sample, same result every time) \\
+Linearity & The range of values the test can measure accurately \\
+Analytical sensitivity & The smallest amount the test can detect \\
+Analytical specificity & The test's ability to measure only the target substance, not similar ones \\
+Interference testing & Checking whether other substances in blood (drugs, bilirubin, lipids) affect the result \\
+Reference ranges & Establishing normal ranges for the specific population served by the lab \\
 \bottomrule
 \end{longtable}
 
 \subsubsection{What This Means For You}
 
-Different labs can get different results on the same sample if they use different methods or instruments. This is why your reference ranges may differ between Quest Diagnostics and your hospital lab. Neither is necessarily wrong --- they are measuring the same thing with slightly different technology. This is also why you should have your monitoring tests done at the same lab whenever possible.
+Different labs can get slightly different results on the same sample if they use different methods or instruments. (For FDA-cleared commercial tests, labs \emph{verify} key performance traits such as accuracy, precision, reportable range, and reference ranges before patient testing.) This is why your reference ranges may differ between commercial labs (such as Quest Diagnostics or Labcorp) and your hospital lab. Neither is necessarily wrong --- they are measuring the same thing with slightly different technology. This is also why you should have your monitoring tests done at the same lab whenever possible.
 
 \clearpage
 \section{Measurement Uncertainty --- The Margin of Error}
@@ -163,7 +163,7 @@ Every lab result has a margin of error, called measurement uncertainty. This is 
 
 \subsubsection{What This Means For You}
 
-If your potassium is reported as 5.3 mEq/L with a measurement uncertainty of $\pm$0.2 mEq/L, the true value could be anywhere from 5.1 to 5.5 mEq/L. This is why:
+If your potassium is reported as 5.3 mEq/L with a measurement uncertainty of $\pm$0.2 mEq/L, the true value could be anywhere from 5.1 to 5.5 mEq/L. (Typical adult serum potassium reference ranges are roughly 3.5--5.0 or 3.5--5.1 mEq/L, depending on the lab and assay.) This is why:
 
 \begin{itemize}
     \item A result that is barely outside the reference range may actually be normal when uncertainty is considered.
@@ -176,17 +176,17 @@ If your potassium is reported as 5.3 mEq/L with a measurement uncertainty of $\p
 
 Here is a practical checklist for being your own quality control advocate:
 
-\subsection{What Preparation Is Needed}
+\subsection{Before and During Your Draw}
 
 \begin{enumerate}
     \item \textbf{Verify your identity.} Make sure the phlebotomist confirms your name and date of birth before drawing blood.
-    \item \textbf{Mention all medications and supplements.} Especially biotin, vitamin C, and anything that might affect results.
+    \item \textbf{Mention all medications and supplements.} Especially biotin (which can interfere with certain thyroid, hormone, and heart-marker tests), vitamin C, and anything else that might affect results.
     \item \textbf{Ask about fasting requirements.} Do not assume --- ask explicitly.
-    \item \textbf{Mention recent imaging with IV contrast.} This can affect creatinine and thyroid tests.
-    \item \textbf{Ask about exercise restrictions.} Avoid vigorous exercise for 24 hours before blood work.
+    \item \textbf{Mention recent imaging with IV contrast.} This can temporarily affect creatinine and thyroid tests.
+    \item \textbf{Ask about exercise restrictions.} For certain tests, your doctor may advise avoiding vigorous exercise for 24 hours beforehand.
 \end{enumerate}
 
-\subsection{What Happens After the Test}
+\subsection{After Your Results Come Back}
 
 \begin{enumerate}
     \item \textbf{Check your results when they are available.} Most labs post results to patient portals within 24--72 hours.
@@ -202,13 +202,15 @@ Here is a practical checklist for being your own quality control advocate:
 \begin{itemize}
     \item A result that is dramatically different from your previous results without a clear explanation.
     \item A result that contradicts your symptoms (for example, a normal TSH when you have clear symptoms of hypothyroidism).
-    \item A result that was released very quickly or very slowly --- both may indicate issues with the testing process.
-    \item A result that was flagged as ``critical'' but you were not notified by your doctor.
-    \item A result where the reference range does not match your age and sex.
+    \item An unexpectedly long delay in releasing a routine result (sometimes due to send-out testing, dilution, or re-testing for verification --- though fast release on automated analyzers is normal).
+    \item A result that was flagged as ``critical'' (panic value) but you were not notified by your doctor.
+    \item A result where the reference range does not match your age, sex, or pregnancy status.
     \item A result where the units seem wrong or unfamiliar.
 \end{itemize}
 
-If you notice any of these, \textbf{ask your doctor to verify the result} before any treatment is started. This is not being difficult --- this is being a responsible patient.
+If you notice any of these, \textbf{ask your doctor to verify the result} before any non-urgent treatment is started. This is not being difficult --- this is being a responsible patient.
+
+\textbf{Urgent safety note:} If a result is flagged as \emph{critical} and your doctor has not contacted you, call your doctor's office right away (or the after-hours line) to confirm it. If you have severe symptoms --- such as chest pain, trouble breathing, confusion, fainting, severe weakness, or uncontrolled bleeding --- call 911 or go to the nearest emergency room immediately. Do not wait for a portal message or repeat test.
 
 \clearpage
 \section{When to Request a Repeat Test}
